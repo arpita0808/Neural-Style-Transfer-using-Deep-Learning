@@ -1,0 +1,6 @@
+tensorflow
+tensorflow_hub
+numpy
+matplotlib
+opencv-python
+Pillow
